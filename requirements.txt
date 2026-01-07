@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+langchain
+langchain-openai
+langgraph
+supabase
+google-api-python-client
+google-auth
+google-auth-oauthlib
+python-dotenv
+vobject
+Pillow
